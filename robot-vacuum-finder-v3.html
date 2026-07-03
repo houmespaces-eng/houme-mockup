@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Robot Vacuum Finder — Houme India</title>
+<meta name="description" content="Find the right robot vacuum for your Indian home in 6 questions. Marble, tiles, pets, home size, service network — architect-validated by Houme India.">
+<meta property="og:title" content="Robot Vacuum Finder — Houme India">
+<meta property="og:description" content="6 sawaal, aur aapka perfect robot vacuum match — plus kaunse models NAHI lene chahiye. By Houme India.">
+<meta property="og:type" content="website">
+<style>
+/* ══ HOUME TOOL ENGINE v3 — shared styles (copy unchanged for every appliance tool) ══ */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{
+  --red:#e8342a;--redd:#c22318;--redbg:#fdeeed;--redmid:#f5c4b8;
+  --bk:#141414;--wh:#fff;--bg:#f8f7f3;--br:#e6e4dd;--gt:#777;--gs:#a09c94;
+  --eco:#e8f5ee;--ecob:#22a860;--ecot:#15703d;
+  --vfm:#eaf0ff;--vfmb:#3b6fe0;--vfmt:#1c3f90;
+  --pre:#fff6e6;--preb:#d97706;--pret:#844b08;
+  --rej:#fef2f2;--rejb:#ef4444;--rejt:#991b1b;
+  --amz:#ff9900;--fk:#2874f0;--wa:#25D366;
+  --r:14px;--rs:10px;
+}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--bk);min-height:100dvh;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;left:0;top:0;bottom:0;width:6px;background:var(--red);z-index:20}
+.script{font-style:italic;color:var(--red);font-weight:600}
+/* HEADER */
+.hdr{background:var(--bg);padding:12px 20px 10px 26px;position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:10px;border-bottom:1.5px solid var(--br)}
+.hdr-logo{background:var(--red);color:var(--wh);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;padding:5px 14px;border-radius:4px}
+.hdr-sub{font-size:11px;color:var(--gt);letter-spacing:.3px}
+/* PROGRESS */
+.prog{background:var(--wh);padding:10px 20px 12px 26px;border-bottom:1px solid var(--br);position:sticky;top:50px;z-index:9;display:none}
+.prog.show{display:block}
+.prog-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.prog-label{font-size:11px;color:var(--gs);font-weight:600}
+.seg-pill{font-size:11px;font-weight:800;padding:2px 8px;border-radius:20px;display:none}
+.seg-pill.eco{display:inline;background:var(--eco);color:var(--ecot)}
+.seg-pill.vfm{display:inline;background:var(--vfm);color:var(--vfmt)}
+.seg-pill.pre{display:inline;background:var(--pre);color:var(--pret)}
+.prog-bar{height:3px;background:var(--br);border-radius:2px;overflow:hidden}
+.prog-fill{height:100%;background:var(--red);border-radius:2px;transition:width .4s}
+.main{max-width:520px;margin:0 auto;padding:0 16px 40px}
+/* HERO */
+.hero{text-align:center;padding:36px 8px 40px;animation:up .3s ease}
+.hero h1{font-size:32px;font-weight:900;line-height:1.1;margin-bottom:4px;letter-spacing:-.5px}
+.hero h1 .accent{color:var(--red)}
+.hero-tag{display:inline-block;font-size:12px;font-style:italic;color:var(--red);font-weight:600;margin-bottom:12px}
+.hero p{font-size:14px;color:var(--gt);line-height:1.6;margin-bottom:16px;max-width:360px;margin-left:auto;margin-right:auto}
+/* Authority block */
+.auth{display:flex;align-items:center;gap:12px;background:var(--wh);border:1px solid var(--br);border-left:4px solid var(--red);border-radius:0 var(--rs) var(--rs) 0;padding:12px 14px;text-align:left;max-width:380px;margin:0 auto 18px}
+.auth-av{width:48px;height:48px;border-radius:50%;background:var(--red);color:var(--wh);display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:900;flex-shrink:0;overflow:hidden}
+.auth-av img{width:100%;height:100%;object-fit:cover}
+.auth-name{font-size:13px;font-weight:800}
+.auth-line{font-size:12px;color:var(--gt);font-style:italic;line-height:1.45}
+/* Stats */
+.hstats{display:flex;justify-content:center;gap:26px;margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid var(--br)}
+.hstat-num{font-size:21px;font-weight:900;color:var(--red);letter-spacing:-.5px}
+.hstat-lbl{font-size:11px;color:var(--gt);line-height:1.35;margin-top:1px}
+.start-btn{display:inline-block;padding:16px 48px;background:var(--red);color:var(--wh);border:none;border-radius:var(--rs);font-size:16px;font-weight:800;cursor:pointer;transition:opacity .2s;letter-spacing:.2px}
+.start-btn:active{opacity:.8}
+.hero-trust{font-size:11px;color:var(--gs);margin-top:12px}
+/* QUESTION */
+.qcard{background:var(--wh);border-radius:var(--r);padding:22px 18px;box-shadow:0 1px 8px rgba(0,0,0,.05);animation:up .25s ease;margin-top:20px}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.back-btn{background:none;border:none;font-size:13px;color:var(--red);cursor:pointer;padding:0 0 10px;font-weight:800;display:block}
+.q-step{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:var(--red);margin-bottom:6px}
+.q-title{font-size:21px;font-weight:900;line-height:1.2;margin-bottom:6px;letter-spacing:-.3px}
+.q-why{font-size:13px;color:var(--gt);line-height:1.6;background:var(--bg);border-left:4px solid var(--red);padding:9px 13px;border-radius:0 8px 8px 0;margin-bottom:18px}
+.opts{display:flex;flex-direction:column;gap:8px;margin-bottom:16px}
+.opt{display:flex;align-items:center;gap:12px;padding:13px 14px;border:2px solid var(--br);border-radius:var(--rs);background:var(--wh);cursor:pointer;text-align:left;width:100%;transition:border-color .15s,background .15s}
+.opt:active{background:#f9f9f6}
+.opt.sel{border-color:var(--red);background:var(--redbg)}
+.opt-ico{width:34px;height:34px;flex-shrink:0;background:var(--bg);border-radius:var(--rs);display:flex;align-items:center;justify-content:center;font-size:17px}
+.opt.sel .opt-ico{background:var(--red)}
+.opt-lbl{font-size:14px;font-weight:700;line-height:1.3}
+.opt-sub{font-size:12px;color:var(--gt);margin-top:2px}
+.opt-band{display:inline-block;font-size:11px;font-weight:800;color:var(--red);background:var(--redbg);border-radius:4px;padding:1px 7px;margin-top:3px}
+.nxt{width:100%;padding:15px;background:var(--red);color:var(--wh);border:none;border-radius:var(--rs);font-size:15px;font-weight:800;cursor:pointer;transition:opacity .2s}
+.nxt:disabled{opacity:.25;cursor:not-allowed}
+.amp-warn{background:var(--pre);border:1.5px solid var(--preb);border-radius:var(--rs);padding:12px;font-size:12px;color:var(--pret);line-height:1.5;margin-bottom:12px;display:none}
+.amp-warn.show{display:block}
+/* FUNNEL */
+.funnel{text-align:center;padding:60px 20px;animation:up .3s ease}
+.funnel-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;max-width:280px;margin:0 auto 20px}
+.fdot{width:8px;height:8px;border-radius:50%;transition:all .6s ease}
+.fdot.on{background:var(--red)}
+.fdot.off{background:var(--br);transform:scale(.5);opacity:.3}
+.funnel-num{font-size:40px;font-weight:900;margin-bottom:4px;letter-spacing:-1px}
+.funnel-num span{color:var(--gt);font-size:19px;font-weight:400;letter-spacing:0}
+.funnel-txt{font-size:13px;color:var(--gt)}
+.funnel-note{font-size:11px;color:var(--gs);margin-top:16px}
+/* LOADING */
+.loading{text-align:center;padding:80px 20px;animation:up .3s}
+.spinner{width:36px;height:36px;border:3px solid var(--br);border-top-color:var(--red);border-radius:50%;animation:spin .7s linear infinite;margin:0 auto 16px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.loading p{font-size:14px;color:var(--gt)}
+/* RESULT */
+.result{animation:up .3s;padding-top:20px}
+.result-hdr h2{font-size:24px;font-weight:900;margin-bottom:4px;letter-spacing:-.3px}
+.result-hdr p{font-size:12px;color:var(--gt);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:14px}
+.chip{background:var(--wh);border:1px solid var(--br);border-radius:20px;padding:3px 9px;font-size:11px;color:#444}
+.funnel-final{display:flex;align-items:center;gap:10px;background:var(--wh);border:1px solid var(--br);border-radius:var(--rs);padding:10px 14px;margin-bottom:16px}
+.funnel-final-num{font-size:26px;font-weight:900;color:var(--ecob);letter-spacing:-1px}
+.funnel-final-txt{font-size:12px;color:var(--gt);line-height:1.35}
+.funnel-final-txt b{color:var(--bk)}
+.alert{border-radius:var(--rs);padding:12px;margin-bottom:14px;font-size:12px;line-height:1.5}
+.alert.warn{background:var(--pre);border:1.5px solid var(--preb);color:var(--pret)}
+.alert.info{background:var(--vfm);border:1.5px solid var(--vfmb);color:var(--vfmt)}
+/* SECTION LABEL */
+.sec-label{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.9px;color:var(--gt);margin:20px 0 10px;padding-bottom:7px;border-bottom:2px solid var(--br)}
+/* PRODUCT CARD */
+.pcard{background:var(--wh);border-radius:var(--r);overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.06);margin-bottom:14px}
+.pcard.pri{border:2px solid var(--red)}
+.pbadge{padding:8px 16px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.8px}
+.pbadge.best{background:var(--red);color:var(--wh)}
+.pbadge.alt{background:var(--bg);color:var(--gt)}
+.pbadge.lead{background:var(--vfm);color:var(--vfmt)}
+.pbody{padding:16px}
+.ptop{display:flex;gap:12px;margin-bottom:12px;align-items:center}
+.pimg{width:64px;height:64px;border-radius:var(--rs);background:var(--bg);border:1px solid var(--br);display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:900;color:var(--gs);flex-shrink:0;overflow:hidden}
+.pimg img{width:100%;height:100%;object-fit:contain}
+.pname{font-size:16px;font-weight:900;line-height:1.2;letter-spacing:-.2px}
+.pseg{font-size:11px;color:var(--gs);margin-top:2px}
+.prices{display:flex;gap:6px;margin-bottom:4px}
+.price-tag{flex:1;border:1.5px solid var(--br);border-radius:var(--rs);padding:8px 10px;text-align:center;position:relative}
+.price-tag.low{border-color:var(--ecob);background:#f7fdf9}
+.price-tag .ptag-price{font-size:16px;font-weight:900;display:block}
+.price-tag .ptag-platform{font-size:11px;color:var(--gt)}
+.price-tag .ptag-low{position:absolute;top:-8px;right:6px;background:var(--ecob);color:var(--wh);font-size:9px;font-weight:800;padding:1px 6px;border-radius:10px;text-transform:uppercase}
+.price-upd{font-size:11px;color:var(--gs);margin-bottom:12px;text-align:right}
+.specs{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:14px}
+.spec{background:var(--bg);border-radius:6px;padding:3px 9px;font-size:11px;color:#444;font-weight:500}
+.reasons{margin-bottom:12px}
+.reasons-hd{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;color:var(--red);margin-bottom:8px}
+.reason{font-size:13px;line-height:1.45;color:#222;margin-bottom:6px;padding-left:4px}
+.disclosure{font-size:11px;color:var(--gs);line-height:1.45;margin-bottom:10px;font-style:italic}
+.buy-row{display:flex;gap:8px}
+.buy-btn{flex:1;padding:12px 8px;border-radius:var(--rs);font-size:13px;font-weight:800;cursor:pointer;border:none;text-decoration:none;text-align:center;display:block;transition:opacity .2s}
+.buy-btn:active{opacity:.8}
+.buy-amz{background:var(--amz);color:#000}
+.buy-fk{background:var(--fk);color:var(--wh)}
+.upgrade{background:#f5faf0;border:1.5px solid #86c87c;border-radius:var(--rs);padding:12px;margin-bottom:12px;font-size:12px;color:#2a5c20;line-height:1.45}
+.consider{background:var(--bg);border-radius:var(--rs);padding:10px;font-size:12px;color:#555;margin-bottom:12px;line-height:1.45}
+.consider b{color:#333}
+/* ACCESSORIES */
+.acc-card{display:flex;align-items:center;gap:12px;background:var(--wh);border:1px solid var(--br);border-radius:var(--rs);padding:12px 14px;margin-bottom:8px}
+.acc-ico{width:38px;height:38px;background:var(--redbg);border-radius:var(--rs);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.acc-name{font-size:13px;font-weight:800}
+.acc-why{font-size:12px;color:var(--gt);line-height:1.4;margin-top:1px}
+.acc-btn{flex-shrink:0;font-size:12px;font-weight:800;color:var(--red);border:2px solid var(--red);border-radius:8px;padding:7px 12px;text-decoration:none;white-space:nowrap}
+.acc-btn.soon{color:var(--gs);border-color:var(--br);pointer-events:none}
+/* LEAD */
+.lead-sub{font-size:12px;color:var(--gt);margin:4px 0 12px;line-height:1.5}
+.lead-row{display:flex;gap:8px}
+.lead-input{flex:1;padding:12px;border:1.5px solid var(--br);border-radius:var(--rs);font-size:15px;min-width:0;font-family:inherit}
+.lead-input:focus{outline:none;border-color:var(--red)}
+.lead-btn{padding:12px 18px;background:var(--red);color:var(--wh);border:none;border-radius:var(--rs);font-weight:800;font-size:14px;cursor:pointer}
+.lead-err{font-size:11px;color:var(--rejb);margin-top:6px;display:none}
+.lead-err.show{display:block}
+.lead-ok{font-size:13px;color:var(--ecot);font-weight:700;padding:8px 0;line-height:1.5}
+/* REJECTS */
+.notbuy{background:var(--rej);border-radius:var(--r);padding:18px;margin-bottom:14px}
+.notbuy-hd{font-size:16px;font-weight:900;margin-bottom:4px;color:var(--rejt)}
+.notbuy-sub{font-size:12px;color:#999;margin-bottom:14px}
+.rej-card{display:flex;align-items:flex-start;gap:12px;background:var(--wh);border:1.5px solid #fecaca;border-radius:var(--rs);padding:12px;margin-bottom:8px;opacity:.9}
+.rej-card:last-child{margin-bottom:0}
+.rej-x{width:32px;height:32px;flex-shrink:0;background:#fee2e2;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:800;color:var(--rejb)}
+.rej-name{font-size:13px;font-weight:800;color:#333}
+.rej-price{font-size:11px;color:var(--gt);font-weight:400}
+.rej-reason{font-size:11px;color:var(--rejt);margin-top:3px;line-height:1.35}
+/* TIPS */
+.tips-wrap{margin-bottom:14px}
+.tips-toggle{width:100%;display:flex;justify-content:space-between;align-items:center;background:var(--wh);border:1px solid var(--br);border-radius:var(--rs);padding:14px;cursor:pointer;font-size:14px;font-weight:800;color:var(--bk);text-align:left;gap:8px}
+.tips-toggle span{font-size:18px;transition:transform .2s;flex-shrink:0}
+.tips-toggle.open span{transform:rotate(180deg)}
+.tips-body{background:var(--wh);border:1px solid var(--br);border-top:none;border-radius:0 0 var(--rs) var(--rs);padding:14px;display:none}
+.tips-body.open{display:block}
+.tip{display:flex;gap:10px;font-size:12px;color:#333;line-height:1.5;margin-bottom:10px}
+.tip:last-child{margin-bottom:0}
+.tip-ico{font-size:14px;flex-shrink:0}
+/* OFFERS */
+.offers-btn{display:block;text-align:center;background:var(--wh);border:2px dashed var(--red);border-radius:var(--rs);padding:13px;color:var(--red);font-size:13px;font-weight:800;text-decoration:none;margin-bottom:14px}
+/* CROSS TOOLS */
+.xgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
+.xtool{background:var(--wh);border:1px solid var(--br);border-radius:var(--rs);padding:12px;text-decoration:none;color:var(--bk);display:block;position:relative}
+.xtool:active{border-color:var(--red)}
+.xtool-ico{font-size:20px;margin-bottom:5px}
+.xtool-name{font-size:13px;font-weight:800;line-height:1.25}
+.xtool-sub{font-size:11px;color:var(--gt);margin-top:2px;line-height:1.35}
+.xtool-badge{position:absolute;top:8px;right:8px;font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;padding:2px 6px;border-radius:8px}
+.xb-live{background:var(--eco);color:var(--ecot)}
+.xb-soon{background:var(--bg);color:var(--gs)}
+/* HERO EXPLAINER */
+.explain{background:var(--wh);border:1px solid var(--br);border-radius:var(--r);padding:14px 16px;text-align:left;max-width:380px;margin:0 auto 14px}
+.explain-hd{font-size:13px;font-weight:800;color:var(--red);margin-bottom:5px}
+.explain p{font-size:13px;color:#333;line-height:1.6;margin:0 0 10px;max-width:none}
+.benes{display:flex;flex-wrap:wrap;gap:6px}
+.bene{font-size:11px;font-weight:700;background:var(--redbg);color:var(--redd);border-radius:20px;padding:4px 10px}
+/* RESULT TOP ACTIONS */
+.topbar{display:flex;gap:8px;margin-bottom:14px}
+.editbtn{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:11px;border:2px solid var(--br);border-radius:var(--rs);background:var(--wh);font-size:13px;font-weight:800;color:var(--bk);cursor:pointer;text-decoration:none}
+.editbtn.wa{border-color:var(--wa);color:#128C4B}
+/* BUDGET LADDER */
+.lad{background:var(--wh);border-radius:var(--r);overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.06);margin-bottom:10px;border:1px solid var(--br)}
+.lad-tag{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;padding:12px 16px 0;display:block}
+.lad-tag.down{color:var(--preb)}
+.lad-tag.up{color:var(--ecob)}
+.lad-hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:6px 16px 0}
+.lad-name{font-size:14px;font-weight:900}
+.lad-price{font-size:13px;font-weight:800;color:var(--red);white-space:nowrap}
+.lad-points{padding:8px 16px 12px}
+.lad-pt{display:flex;gap:8px;font-size:12px;line-height:1.5;margin-bottom:5px;color:#333}
+.lad-pt.bad::before{content:"▼";color:var(--preb);font-size:10px;margin-top:2px}
+.lad-pt.good::before{content:"▲";color:var(--ecob);font-size:10px;margin-top:2px}
+.lad-cta{display:block;margin:0 16px 14px;text-align:center;padding:10px;border:2px solid var(--br);border-radius:var(--rs);font-size:12px;font-weight:800;color:var(--bk);text-decoration:none}
+/* SHARE + CTA */
+.share-btn{display:block;width:100%;text-align:center;background:var(--wa);color:var(--wh);border:none;border-radius:var(--rs);padding:14px;font-size:14px;font-weight:800;text-decoration:none;margin-bottom:10px;cursor:pointer}
+.consult{display:block;text-align:center;padding:13px;border:2px solid var(--red);border-radius:var(--rs);color:var(--red);font-size:14px;font-weight:800;text-decoration:none;margin-bottom:10px}
+.restart{width:100%;padding:14px;background:transparent;border:2px solid var(--br);border-radius:var(--rs);font-size:14px;font-weight:600;color:var(--gt);cursor:pointer}
+/* FAQ */
+.faq{max-width:520px;margin:0 auto;padding:24px 16px 60px}
+.faq h2{font-size:18px;font-weight:900;margin-bottom:4px;display:inline-block;border-bottom:3px solid var(--red);padding-bottom:2px}
+.faq .faq-sub{font-size:12px;color:var(--gt);margin-bottom:14px}
+.faq details{background:var(--wh);border:1px solid var(--br);border-radius:var(--rs);padding:12px 14px;margin-bottom:8px}
+.faq summary{font-size:13px;font-weight:800;cursor:pointer}
+.faq p{font-size:12px;color:#444;margin-top:8px;line-height:1.6}
+/* FOOTER */
+.tfoot{background:var(--bk);padding:20px 20px 26px;text-align:center;border-top:4px solid var(--red);margin-top:24px}
+.tfoot-logo{font-size:13px;font-weight:900;letter-spacing:2px;text-transform:uppercase;color:var(--wh);margin-bottom:3px}
+.tfoot-tag{font-size:11px;color:#888;margin-bottom:10px}
+.tfoot a{font-size:11px;color:#999;text-decoration:none;margin:0 8px}
+</style>
+</head>
+<body>
+<header class="hdr">
+  <div class="hdr-logo">Houme India</div>
+  <div class="hdr-sub" id="hdrSub"></div>
+</header>
+<div class="prog" id="prog">
+  <div class="prog-row">
+    <span class="prog-label" id="pLabel"></span>
+    <span class="seg-pill" id="segPill"></span>
+  </div>
+  <div class="prog-bar"><div class="prog-fill" id="pFill" style="width:0%"></div></div>
+</div>
+<div class="main" id="main">
+<noscript><p style="padding:40px 0">This tool needs JavaScript. Meanwhile, read the FAQ below — or watch Houme India's robot vacuum guides on YouTube.</p></noscript>
+</div>
+
+<!-- ══ CRAWLABLE FAQ — static HTML for Google ══ -->
+<section class="faq">
+  <h2>Robot Vacuum FAQ — India</h2>
+  <div class="faq-sub">By Houme India · quick answers before you buy</div>
+  <details><summary>LiDAR navigation vs gyroscope — kya difference hai?</summary>
+    <p>LiDAR laser se ghar ka map banata hai — systematic, row-by-row cleaning, no missed spots. Gyroscope robots andaaze se chalte hain — random path, same jagah baar-baar, corners miss. 2026 mein ₹18,000+ price par LiDAR ke bina robot lena paise ki barbadi hai.</p>
+  </details>
+  <details><summary>Indian marble/tile floors ke liye kitna suction kaafi hai?</summary>
+    <p>Hard floors ke liye 5,000–8,000 Pa comfortably kaafi hai. 20,000+ Pa ka fayda mainly carpets par hai. Carpet nahi hai toh sirf suction number ke liye extra paisa mat do — LiDAR, anti-tangle brush aur service network par kharch karo.</p>
+  </details>
+  <details><summary>Auto-empty station worth it hai kya?</summary>
+    <p>Bina station ke dustbin har 1–2 din mein khali karna padta hai. Auto-empty ke saath 45–60 din haath lagane ki zaroorat nahi. Daily emptying se dikkat nahi toh ₹10,000–13,000 bachao; "set and forget" chahiye toh station wala lo.</p>
+  </details>
+  <details><summary>Pet hai ghar mein — kaunsa robot vacuum lena chahiye?</summary>
+    <p>Pet hair standard brush mein wrap ho jaate hain. Anti-tangle / Zero-Tangle brush design wale models lo — yeh hair ko wrap hone se pehle cut ya redirect kar dete hain.</p>
+  </details>
+  <details><summary>Premium Omni station ke liye ghar mein kya chahiye?</summary>
+    <p>16 Amp dedicated socket (washing machine jaisa point). Omni station ka hot-water heating element 6 Amp extension board par nahi chalega — circuit trip hoga. Pehle electrician se point lagwao.</p>
+  </details>
+  <details><summary>Robot vacuum mein kaunsa paani daalein?</summary>
+    <p>Sirf RO purified water. Tap water se pump scaling, aur Phenyl/Lizol se pump aur seals kharab — warranty void ho sakti hai.</p>
+  </details>
+</section>
+<footer class="tfoot">
+  <div class="tfoot-logo">Houme India</div>
+  <div class="tfoot-tag">We stand for making life better</div>
+  <div>
+    <a href="https://www.youtube.com/@Houmeindia" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.instagram.com/houmeindia/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://houmeindia.com" target="_blank" rel="noopener">houmeindia.com</a>
+  </div>
+</footer>
+
+<script>
+/* ═══════════════════════════════════════════════════════════════════
+   HOUME TOOL ENGINE v3
+   ONE engine + ONE config. To build a new appliance tool:
+   1. Copy this file, rename (e.g. chimney-finder.html)
+   2. Edit ONLY the TOOL object below (questions, rules, products,
+      accessories, tips, faq in the HTML above)
+   3. Run the permutation test (ask Claude) before publishing
+   Everything below TOOL — the engine — stays identical across tools.
+   ═══════════════════════════════════════════════════════════════════ */
+const TOOL = {
+  slug: "robot-vacuum",
+  label: "Robot Vacuum Finder",
+  toolUrl: "https://houmeindia.com/tools/robot-vacuum-finder/", // final URL after WP deploy
+  pricesUpdated: "2 July 2026",            // RIYA: update with every price refresh
+  leadWebhook: "https://formspree.io/f/mzdlvrpg", // shared Houme lead endpoint (replace with Pabbly at scale)
+  offersLink: "#AFF-offers-robot-vacuums", // AFF: Amazon "best offers on robot vacuums" tagged link
+  consultLink: "https://houmelifestyle.setmore.com/",
+  sourceVideo: "https://www.youtube.com/@Houmeindia", // AFF: link to Sourabh's robot vacuum video
+  startCount: 127,
+  funnelFloors: [60,34,16,7,3], // min options shown after each question — last filter always stays meaningful
+
+  hero: {
+    h1: 'Find the right<br><span class="accent">robot vacuum</span><br>for your home',
+    tag: "Indian Homes Ke Liye",
+    explainTitle: "🤖 Robot vacuum kya hota hai?",
+    explainBody: "Ek chhota gol robot jo khud-ba-khud poore ghar ka jhadu aur pocha karta hai. Aap button dabao ya phone se chalao — yeh bed aur sofa ke neeche tak saaf karke, khud apni charging par wapas chala jata hai. Na roz jhadu ki tension, na kaamwali ke bharose ka intezaar.",
+    benefits: ["⏱️ Roz ka 30–60 min bachta hai","🧹 Jhadu + pocha dono","📱 Phone se control","🛋️ Bed/sofa ke neeche bhi"],
+    desc: "5 chhote sawaal — aapke ghar ka exact match, kaunse models skip karne hain, aur kya saath lagega.",
+    authorityName: "Ar. Sourabh Jain",
+    authorityLine: '"Maine 15+ robot vacuums Indian homes mein test kiye hain — yeh tool wahi experience use karta hai."',
+    authorityImg: "", // RIYA: paste Sourabh photo URL; initials show until then
+    stats: [["127+","models filtered"],["5","chhote sawaal"],["2 min","bas itna time"]]
+  },
+
+  /* Questions. Each option: v, lbl, sub, ico, band (optional price band),
+     fun (funnel elimination factor), reason (Hinglish line used on result). */
+  questions: [
+    {id:"flooring", step:"Sawaal 1 of 5 — Flooring", title:"Aapke ghar mein kaun sa flooring hai?",
+     why:"Marble/tiles ke liye kam suction kaafi hota hai — paisa bachta hai. Carpet ke liye zyada powerful robot chahiye.",
+     opts:[
+      {v:"hard", lbl:"Marble / Tiles / Granite", sub:"Hard floor — zyada tar Indian homes", ico:"🪨", fun:.60, reason:"🪨 Hard floor ke liye yeh suction perfect — zyada overkill hoti"},
+      {v:"carpet", lbl:"Carpet ya thick rugs hain", sub:"Zyada suction + mop-lift chahiye", ico:"🟫", fun:.38, reason:"🟫 Carpet ke liye humne higher-suction pick kiya — deep cleaning hogi"}]},
+    {id:"hair", step:"Sawaal 2 of 5 — Baal Factor", title:"Ghar mein pet hai? Ya jhadu mein aksar baal aate hain?",
+     why:"Safai karte waqt baal robot ke brush mein lipat jaate hain aur roz nikalne padte hain. Anti-tangle brush alag design hota hai — baalon ko kaat kar seedha dustbin mein daal deta hai.",
+     opts:[
+      {v:"none", lbl:"Nahi — yeh problem nahi hai", sub:"Standard brush kaafi hai", ico:"✅", fun:.60, reason:"✅ Standard brush kaafi hai — no tangle risk"},
+      {v:"hair", lbl:"Haan, ghar mein lambe baal hain", sub:"Brush mein lipat jaate hain — anti-tangle better", ico:"💇", fun:.55, reason:"💇 Anti-tangle brush — lambe baal handle honge"},
+      {v:"pet", lbl:"Pet hai — dog ya cat", sub:"Pet hair ke liye anti-tangle zaroori", ico:"🐾", fun:.50, reason:"🐾 Anti-tangle brush — pet hair wrap nahi hoga"}]},
+    {id:"size", step:"Sawaal 3 of 5 — Ghar ka Size", title:"Aapka ghar kitna bada hai?",
+     why:"Bada ghar = badi battery aur bada dustbin chahiye — warna robot beech safai mein ruk kar charge hone chala jayega.",
+     opts:[
+      {v:"small", lbl:"1–2 BHK", sub:"Under 1,500 sq ft", ico:"🏠", fun:.50, reason:"🫧 Vacuum + pocha dono ek pass mein — alag pocha nahi lagana"},
+      {v:"medium", lbl:"2–3 BHK", sub:"1,500 – 3,500 sq ft", ico:"🏡", fun:.45, reason:"🫧 Vacuum + pocha dono ek pass mein — alag pocha nahi lagana"},
+      {v:"large", lbl:"3+ BHK / Villa / Duplex", sub:"3,500+ sq ft", ico:"🏘️", fun:.42, reason:"🏘️ Bade ghar ke liye bada battery + bin — ek pass mein poora ghar"}]},
+    {id:"inv", step:"Sawaal 4 of 5 — Aapka Kaam vs Robot ka Kaam", title:"Robot ka dustbin — kitna aap sambhaloge?",
+     why:"Robot ghar saaf karta hai, par uska apna chhota dustbin bharta hai. Basic models mein woh aap khali karte ho. Auto-empty station wale models mein dock khud khali kar leta hai. Premium Omni mein pocha bhi khud dhul jata hai. Price band saamne likha hai — socha-samjha choose karo.",
+     opts:[
+      {v:"manual", lbl:"Dustbin main roz khud khali kar lunga", sub:"Economical — cleaning same, maintenance manual", band:"₹18,000–22,000", ico:"🗑️", fun:.38, reason:"🗑️ Daily emptying okay hai — toh auto-empty pe spend nahi"},
+      {v:"auto", lbl:"45–60 din mein ek baar — dock khud khali kare", sub:"Value for Money — auto-empty station", band:"₹24,000–34,000", ico:"🤖", fun:.35, reason:"🤖 Auto-empty — 45-60 din haath nahi lagana"},
+      {v:"omni", lbl:"Zero involvement — pocha bhi auto dhul jaye", sub:"Premium — full Omni station", band:"₹55,000–65,000", ico:"✨", fun:.32, reason:"✨ Full Omni — dustbin, mop wash, dry, refill — sab auto"}]},
+    {id:"city", step:"Sawaal 5 of 5 — Aapka City", title:"Aap kahan rehte hain?",
+     why:"Har brand ka service network alag hai. Aapke city mein sahi brand = repair fast, robot kam din bandh.",
+     opts:[
+      {v:"metro", lbl:"Metro / Tier-1 City", sub:"Mumbai, Delhi, Bangalore, Chennai, Pune, Hyderabad, Kolkata, Jaipur", ico:"🏙️", fun:.38, reason:""},
+      {v:"tier2", lbl:"Tier-2 / Tier-3 City", sub:"Chhote cities aur towns", ico:"🌆", fun:.35, reason:"🛠️ Aapke city ke service network ke hisaab se pick kiya hai"}]}
+  ],
+
+  /* Derived flags available to rules */
+  derived: { heavy: a => a.flooring === "carpet" || a.size === "large" },
+
+  /* Declarative rules — first match wins. `when` values: exact match;
+     arrays mean any-of; derived flags allowed. */
+  rules: [
+    {when:{inv:"manual", heavy:true},  key:"eco_metro"},
+    {when:{inv:"manual", city:"metro"},key:"eco_metro"},
+    {when:{inv:"manual"},              key:"eco_tier2"},
+    {when:{inv:"auto", heavy:true},    key:"vfm_power"},
+    {when:{inv:"auto", hair:"pet"},    key:"vfm_power"},
+    {when:{inv:"auto", city:"tier2"},  key:"vfm_power"},
+    {when:{inv:"auto"},                key:"vfm_metro"},
+    {when:{inv:"omni", heavy:true},    key:"pre_service"},
+    {when:{inv:"omni", hair:"pet"},    key:"pre_service"},
+    {when:{inv:"omni", city:"tier2"},  key:"pre_service"},
+    {when:{inv:"omni"},                key:"pre_corners"},
+    {when:{},                          key:"eco_metro"}
+  ],
+
+  /* ── PRODUCTS ──  AFF: replace every "#AFF-..." with Rohit's affiliate link.
+     img: paste product image URL (Amazon image is fine). RIYA owns prices. */
+  products: {
+    eco_metro:{seg:"eco",segL:"Economical",
+      pri:{name:"Dreame F10",img:"",amzP:"₹19,999",fkP:"₹20,499",amzLink:"#AFF-amz-dreame-f10",fkLink:"#AFF-fk-dreame-f10",low:"amz",
+        specs:["13,000 Pa","LiDAR","Vac + Mop","5,200 mAh","570ml bin"]},
+      sec:{name:"Eureka Forbes SmartClean Turbo",img:"",amzP:"₹19,999",fkP:"₹19,499",amzLink:"#AFF-amz-eureka",fkLink:"#AFF-fk-eureka",low:"fk",
+        specs:["LiDAR 3.0","7,000 Pa","Vac + Mop","Doorstep service"],
+        consider:"Agar service center proximity aapki top priority hai"},
+      rejects:[
+        {name:"Mi Robot Vacuum Mop 2",price:"~₹18,000",reason:"Gyroscope nav — no LiDAR, random path cleaning"},
+        {name:"iRobot Roomba i2",price:"~₹15,000",reason:"No LiDAR, no mop, random bounce cleaning"},
+        {name:"Ecovacs N30 Plus",price:"₹32,999",reason:"Auto-empty station — aapko zaroorat nahi"},
+        {name:"Ecovacs N50 Pro Omni",price:"₹59,999",reason:"Full Omni station — complete overkill for you"}]},
+    eco_tier2:{seg:"eco",segL:"Economical",
+      pri:{name:"Eureka Forbes SmartClean Turbo",img:"",amzP:"₹19,999",fkP:"₹19,499",amzLink:"#AFF-amz-eureka",fkLink:"#AFF-fk-eureka",low:"fk",
+        specs:["LiDAR 3.0","7,000 Pa","Vac + Mop","90+ service centers","Doorstep support"]},
+      sec:{name:"Dreame F10",img:"",amzP:"₹19,999",fkP:"₹20,499",amzLink:"#AFF-amz-dreame-f10",fkLink:"#AFF-fk-dreame-f10",low:"amz",
+        specs:["13,000 Pa","LiDAR","5,200 mAh","570ml bin"],
+        consider:"Agar max suction aur bada dustbin service network se zyada important hai"},
+      rejects:[
+        {name:"Mi Robot Vacuum Mop 2",price:"~₹18,000",reason:"Gyroscope nav — no LiDAR, random path"},
+        {name:"iRobot Roomba i2",price:"~₹15,000",reason:"No LiDAR, no mop, outdated navigation"},
+        {name:"Narwal Freo X Plus",price:"₹23,990",reason:"Auto-empty — aapne bola daily emptying okay hai"},
+        {name:"Dreame L40 Ultra AE",price:"₹59,999",reason:"₹40,000 extra — zero additional value for you"}]},
+    vfm_power:{seg:"vfm",segL:"Value for Money",
+      pri:{name:"Ecovacs Deebot N30 Plus",img:"",amzP:"₹33,499",fkP:"₹32,999",amzLink:"#AFF-amz-n30plus",fkLink:"#AFF-fk-n30plus",low:"fk",
+        specs:["10,000 Pa","Zero Tangle 2.0","Auto-empty","45–60 days hands-free","90+ offices"]},
+      sec:{name:"Narwal Freo X Plus",img:"",amzP:"₹23,990",fkP:"₹24,490",amzLink:"#AFF-amz-narwal",fkLink:"#AFF-fk-narwal",low:"amz",
+        specs:["7,800 Pa","Zero Tangle","Dust compression","Compact dock"],
+        consider:"Agar budget tight hai — ₹9,000 kam, compact dock",
+        upgrade:"₹9,000 kam but no dedicated auto-empty station — har kuch hafte manually khali karna hoga"},
+      rejects:[
+        {name:"Dreame F10",price:"₹19,999",reason:"No auto-empty — aapko 45–60 din hands-free chahiye"},
+        {name:"Eureka Forbes Turbo",price:"₹19,499",reason:"No auto-empty — daily emptying required"},
+        {name:"Mi Robot Vacuum Mop 2",price:"~₹18,000",reason:"Gyroscope nav — no LiDAR, no auto-empty"},
+        {name:"Ecovacs N50 Pro Omni",price:"₹59,999",reason:"Hot water Omni — overkill for your use case"},
+        {name:"Dreame L40 Ultra AE",price:"₹59,999",reason:"Full Omni station — unnecessary spend"}]},
+    vfm_metro:{seg:"vfm",segL:"Value for Money",
+      pri:{name:"Narwal Freo X Plus",img:"",amzP:"₹23,990",fkP:"₹24,490",amzLink:"#AFF-amz-narwal",fkLink:"#AFF-fk-narwal",low:"amz",
+        specs:["7,800 Pa","Zero Tangle","Dust compression","Compact dock","6N mop pressure"]},
+      sec:{name:"Ecovacs Deebot N30 Plus",img:"",amzP:"₹33,499",fkP:"₹32,999",amzLink:"#AFF-amz-n30plus",fkLink:"#AFF-fk-n30plus",low:"fk",
+        specs:["10,000 Pa","Zero Tangle 2.0","Auto-empty","45–60 days hands-free"],
+        consider:"Agar ₹9,000 zyada invest kar sakte ho dedicated auto-empty station ke liye",
+        upgrade:"₹9,000 zyada = dedicated auto-empty station + 90+ city service network"},
+      rejects:[
+        {name:"Dreame F10",price:"₹19,999",reason:"No auto-empty — aapko hands-free operation chahiye"},
+        {name:"Eureka Forbes Turbo",price:"₹19,499",reason:"No auto-empty — daily manual emptying"},
+        {name:"iRobot Roomba i2",price:"~₹15,000",reason:"No LiDAR, no mop, no auto-empty"},
+        {name:"Ecovacs N50 Pro Omni",price:"₹59,999",reason:"Full Omni — unnecessary for your needs"},
+        {name:"Dreame L40 Ultra AE",price:"₹59,999",reason:"Full Omni — ₹36,000 extra, zero extra value"}]},
+    pre_service:{seg:"pre",segL:"Premium",
+      pri:{name:"Ecovacs Deebot N50 Pro Omni",img:"",amzP:"₹59,999",fkP:"₹61,999",amzLink:"#AFF-amz-n50omni",fkLink:"#AFF-fk-n50omni",low:"amz",
+        specs:["25,000 Pa","ZeroTangle 3.0","75°C hot wash","Full Omni","90+ offices"]},
+      sec:{name:"Dreame L40 Ultra AE",img:"",amzP:"₹59,999",fkP:"₹62,999",amzLink:"#AFF-amz-l40",fkLink:"#AFF-fk-l40",low:"amz",
+        specs:["19,000 Pa","Mop Extend","167°F wash","Corner specialist","Tri-cut 3.0"],
+        consider:"Agar corners aur kitchen grease stains aapki top problem hai"},
+      rejects:[
+        {name:"Dreame F10",price:"₹19,999",reason:"No auto-empty, no hot water — missing everything you need"},
+        {name:"Narwal Freo X Plus",price:"₹23,990",reason:"No hot water mop wash — hygiene gap"},
+        {name:"Ecovacs N30 Plus",price:"₹32,999",reason:"No hot water wash — mop stays dirty"},
+        {name:"Mi Robot Vacuum Mop 2",price:"~₹18,000",reason:"Gyroscope, no auto-empty, no mop wash"}]},
+    pre_corners:{seg:"pre",segL:"Premium",
+      pri:{name:"Dreame L40 Ultra AE",img:"",amzP:"₹59,999",fkP:"₹62,999",amzLink:"#AFF-amz-l40",fkLink:"#AFF-fk-l40",low:"amz",
+        specs:["19,000 Pa","Mop Extend","167°F wash","Corner specialist","Tri-cut 3.0"]},
+      sec:{name:"Ecovacs Deebot N50 Pro Omni",img:"",amzP:"₹59,999",fkP:"₹61,999",amzLink:"#AFF-amz-n50omni",fkLink:"#AFF-fk-n50omni",low:"amz",
+        specs:["25,000 Pa","ZeroTangle 3.0","75°C hot wash","Full Omni","90+ offices"],
+        consider:"Agar service reliability aur max suction corner reach se zyada matter karti hai"},
+      rejects:[
+        {name:"Dreame F10",price:"₹19,999",reason:"No auto-empty, no hot water mop wash"},
+        {name:"Narwal Freo X Plus",price:"₹23,990",reason:"No hot water wash — not the hygiene you need"},
+        {name:"Ecovacs N30 Plus",price:"₹32,999",reason:"No Omni station — mop stays unwashed"},
+        {name:"Ecovacs Y1 Plus",price:"~₹21,000",reason:"Camera nav — dark rooms mein struggle, no Omni"}]}
+  },
+
+  /* ── BUDGET LADDER — shown at result. Honest downgrade (with compromises)
+     and upgrade (with benefits) per segment. AFF: replace links.
+     NOTE: Dreame X40 Ultra specs/price pending Sourabh verification. */
+  budgetLadder: {
+    eco: {
+      cheaper:{name:"ILIFE A20 (budget pick)", price:"~₹13,000–15,000", link:"#AFF-amz-ilife-a20",
+        points:["No LiDAR — random path, kuch jagah miss hongi","Mapping nahi — no-go zones set nahi kar sakte","Chhota service network — repair slow"]},
+      upgrade:{name:"Ecovacs Deebot N30 Plus", price:"₹32,999", link:"#AFF-amz-n30plus",
+        points:["Auto-empty dock — 45–60 din dustbin bhool jao","10,000 Pa — zyada suction","90+ city service network"]}
+    },
+    vfm: {
+      cheaper:{name:"Dreame F10", price:"₹19,999", link:"#AFF-amz-dreame-f10",
+        points:["Auto-empty nahi — dustbin har 1–2 din khali karna hoga","Dock chhota, no dust compression","45–60 din wali freedom nahi milegi"]},
+      upgrade:{name:"Ecovacs N50 Pro Omni", price:"₹59,999", link:"#AFF-amz-n50omni",
+        points:["Pocha khud 75°C hot water se dhulta hai","25,000 Pa flagship suction","True zero involvement — sab kuch auto"]}
+    },
+    pre: {
+      cheaper:{name:"Ecovacs Deebot N30 Plus", price:"₹32,999", link:"#AFF-amz-n30plus",
+        points:["Pocha khud nahi dhulta — ganda mop haath se dhona padega","No hot-water wash — hygiene compromise","Daily involvement wapas aa jayegi"]},
+      upgrade:{name:"Dreame X40 Ultra (flagship)", price:"~₹80,000+", link:"#AFF-amz-x40ultra",
+        points:["AI obstacle avoidance — wires, chappal, khilone detect karta hai","Carpet par mop auto-detach","Har feature ka top-of-the-line version"]}
+    }
+  },
+
+  /* ── ACCESSORIES — competitor's best trick, done better.
+     Shown on every result. AFF: replace links. `segs` limits by segment. */
+  accessories: [
+    {ico:"🔄", name:"Side brush + filter replacement kit", why:"Har 3-4 mahine mein change karna hota hai — abhi ke saath order karo", link:"#AFF-amz-replacement-kit", segs:["eco","vfm","pre"]},
+    {ico:"🧹", name:"Wet & dry vacuum (sofa, gaadi, seedhiyan)", why:"Robot floor karta hai — sofa, mattress, car ke liye yeh", link:"#AFF-amz-karcher-wd3", segs:["eco","vfm","pre"]},
+    {ico:"🔌", name:"16 Amp smart plug", why:"Omni station ke liye scheduling + power monitoring", link:"#AFF-amz-16a-plug", segs:["pre"]},
+    {ico:"💧", name:"RO purified water — robot ke tank ke liye", why:"Tap water = pump scaling. RO nahi hai? Humara RO Selector use karo", link:"#TOOL-ro", segs:["vfm","pre"], isTool:true}
+  ],
+
+  /* ── CROSS-TOOLS — the ecosystem block. Update links as tools go live. */
+  crossTools: [
+    {ico:"🍳", name:"Chimney Finder", sub:"Kitchen ke liye sahi chimney", link:"#TOOL-chimney", live:false},
+    {ico:"💧", name:"RO Purifier Selector", sub:"Paani ke hisaab se sahi RO", link:"#TOOL-ro", live:false},
+    {ico:"❄️", name:"AC Selector", sub:"Room size se sahi AC + tonnage", link:"#TOOL-ac", live:false},
+    {ico:"📐", name:"Room Size Planner", sub:"Har room ka sahi size", link:"#TOOL-room-planner", live:true}
+  ],
+
+  /* Day-1 tips (result page) — includes the questions we removed from the quiz */
+  tips: [
+    ["⚡","<b>Power:</b> Auto-empty/Omni station ke liye 16 Amp dedicated socket best hai (washing machine jaisa point). Extension board par circuit trip hoga — order se pehle electrician se check karo."],
+    ["📶","<b>Wi-Fi:</b> 2.4 GHz par hi connect hoga — 5 GHz pair nahi hota. Router settings check karo."],
+    ["🚪","<b>Bathrooms:</b> First mapping se pehle SAB bathroom doors band. Wet floor = motor dead. No warranty."],
+    ["💧","<b>Paani:</b> Sirf RO water. No tap water, no Phenyl, no Lizol. Pump damage guaranteed."],
+    ["🫧","<b>Sirf vacuum chahiye?</b> Mop tank khali rakho aur vacuum mode use karo — har acha robot ab combo hi aata hai."],
+    ["📐","<b>Dock:</b> 0.5m side + 1.5m front clearance. No direct sunlight. No glass doors nearby."]
+  ]
+
+  /* ── PENDING SOURABH REVIEW (from competitor's PDF — do NOT publish
+     without Sourabh's verdict; slot into products/rejects after review):
+     Ecovacs Y1 Pro, N20 Pro, N30 (base), N30 Pro · Xiaomi S10 ·
+     ILIFE A20 / A30 / V20 · Dreame D9 Max / D10 Plus · Agaro Alpha ·
+     Eureka Forbes robot (unnamed model)
+     Supporting (wet&dry): Agaro Ace, Philips PowerPro Dry, EF Quick Clean DX,
+     Inalsa WD-10/15/20, Bissell Dry, Karcher WD-3, American Micronic ── */
+};
+
+/* ═══════════════ ENGINE — do not edit below this line per-tool ═══════════════ */
+const $=id=>document.getElementById(id);
+function track(ev,data){try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:ev,tool:TOOL.slug},data||{}))}catch(e){}}
+function trackBuy(el){track("tool_buy_click",{product:el.dataset.p,platform:el.dataset.pl})}
+
+let ans={},idx=0,seg=null;
+const SEGF={manual:"eco",auto:"vfm",omni:"pre"};
+const SEGL={eco:"Economical",vfm:"Value for Money",pre:"Premium"};
+
+function activeQs(){return TOOL.questions.filter(q=>!q.showIf||q.showIf(ans))}
+function totalQs(){return activeQs().length}
+function getProductKey(){
+  const flags={};for(const k in (TOOL.derived||{}))flags[k]=TOOL.derived[k](ans);
+  const ctx=Object.assign({},ans,flags);
+  for(const r of TOOL.rules){
+    let ok=true;
+    for(const f in r.when){
+      const w=r.when[f];
+      if(Array.isArray(w)){if(!w.includes(ctx[f])){ok=false;break}}
+      else if(ctx[f]!==w){ok=false;break}
+    }
+    if(ok)return r.key;
+  }
+  return TOOL.rules[TOOL.rules.length-1].key;
+}
+function remainingAfter(n){
+  let r=TOOL.startCount;const qs=activeQs();
+  for(let i=0;i<n&&i<qs.length;i++){
+    const q=qs[i],v=ans[q.id];if(v==null)continue;
+    const o=q.opts.find(o=>o.v===v);
+    const floor=(TOOL.funnelFloors&&TOOL.funnelFloors[i])||2;
+    if(o&&o.fun)r=Math.max(floor,Math.round(r*o.fun));
+  }
+  return r;
+}
+const LS_ANS="houme_ans_"+TOOL.slug;
+function persistAns(){try{localStorage.setItem(LS_ANS,JSON.stringify(ans))}catch(e){}}
+function loadAns(){try{const a=JSON.parse(localStorage.getItem(LS_ANS)||"{}");if(a&&typeof a==="object")return a}catch(e){}return{}}
+function buildReasons(){
+  const out=[];
+  for(const q of activeQs()){
+    const o=q.opts.find(o=>o.v===ans[q.id]);
+    if(o&&o.reason)out.push(o.reason);
+  }
+  return out.slice(0,5);
+}
+/* localStorage profile — shared across all Houme tools */
+function saveProfile(){
+  try{
+    const p=JSON.parse(localStorage.getItem("houme_profile")||"{}");
+    ["city","size","flooring","hair"].forEach(k=>{if(ans[k])p[k]=ans[k]});
+    p.lastTool=TOOL.slug;localStorage.setItem("houme_profile",JSON.stringify(p));
+  }catch(e){}
+}
+function savedLead(){try{return JSON.parse(localStorage.getItem("houme_lead")||"null")}catch(e){return null}}
+
+function updateProg(){
+  const t=totalQs(),pct=Math.round((idx/t)*100);
+  $("pLabel").textContent=`Question ${Math.min(idx+1,t)} of ${t}`;
+  $("pFill").style.width=pct+"%";
+  const sp=$("segPill");
+  if(seg){sp.className="seg-pill "+seg;sp.textContent=SEGL[seg]+" Segment"}
+  else{sp.className="seg-pill";sp.textContent=""}
+}
+function showHero(){
+  $("prog").classList.remove("show");
+  const h=TOOL.hero;
+  const av=h.authorityImg?`<img src="${h.authorityImg}" alt="${h.authorityName}">`:"SJ";
+  $("main").innerHTML=`
+  <div class="hero">
+    <h1>${h.h1}</h1>
+    <div class="hero-tag">${h.tag}</div>
+    <div class="explain">
+      <div class="explain-hd">${h.explainTitle}</div>
+      <p>${h.explainBody}</p>
+      <div class="benes">${h.benefits.map(b=>`<span class="bene">${b}</span>`).join("")}</div>
+    </div>
+    <p>${h.desc}</p>
+    <div class="auth">
+      <div class="auth-av">${av}</div>
+      <div><div class="auth-name">${h.authorityName} · Houme India</div>
+      <div class="auth-line">${h.authorityLine}</div></div>
+    </div>
+    <div class="hstats">${h.stats.map(([n,l])=>`<div><div class="hstat-num">${n}</div><div class="hstat-lbl">${l}</div></div>`).join("")}</div>
+    <button class="start-btn" onclick="startQuiz()">Quiz Shuru Karo →</button>
+    <div class="hero-trust">5 chhote sawaal · 2 minute · free · koi login nahi</div>
+  </div>`;
+}
+function startQuiz(){track("tool_start");$("prog").classList.add("show");renderQ()}
+function renderQ(){
+  updateProg();
+  const q=activeQs()[idx],prev=ans[q.id];
+  $("main").innerHTML=`
+  <div class="qcard">
+    <button class="back-btn" onclick="goBack()">← Back</button>
+    <div class="q-step">${q.step}</div>
+    <div class="q-title">${q.title}</div>
+    <div class="q-why">${q.why}</div>
+    ${q.id==="inv"?`<div class="amp-warn" id="ampW">⚡ <b>Note:</b> Omni station ko 16 Amp socket chahiye — result mein poori detail milegi.</div>`:""}
+    <div class="opts">${q.opts.map(o=>`
+      <button class="opt${prev===o.v?" sel":""}" onclick="pick('${o.v}',this,'${q.id}')">
+        <div class="opt-ico">${o.ico}</div>
+        <div><div class="opt-lbl">${o.lbl}</div><div class="opt-sub">${o.sub}</div>${o.band?`<span class="opt-band">${o.band}</span>`:""}</div>
+      </button>`).join("")}
+    </div>
+    <button class="nxt" id="nxtBtn" ${prev?"":"disabled"} onclick="next()">Next →</button>
+  </div>`;
+  if(q.id==="inv"&&prev==="omni"){const w=$("ampW");if(w)w.classList.add("show")}
+}
+function goBack(){
+  if(idx===0){showHero();return}
+  idx--;renderQ();
+}
+function pick(v,btn,qId){
+  document.querySelectorAll(".opt").forEach(b=>b.classList.remove("sel"));
+  btn.classList.add("sel");
+  ans[qId]=v;
+  persistAns();
+  track("tool_answer",{q:qId,v:v});
+  if(qId==="inv"){
+    seg=SEGF[v]||null;updateProg();
+    if(v==="omni"){const w=$("ampW");if(w)w.classList.add("show")}
+  }
+  $("nxtBtn").disabled=false;
+}
+function next(){
+  const qs=activeQs(),q=qs[idx];
+  const from=remainingAfter(idx),to=remainingAfter(idx+1);
+  showFunnel(from,to,()=>{
+    idx++;
+    if(idx>=activeQs().length){showLoading();return}
+    renderQ();
+  });
+}
+function showFunnel(from,to,cb){
+  const total=40,on=Math.max(1,Math.round((to/TOOL.startCount)*total));
+  let dots="";for(let i=0;i<total;i++)dots+=`<div class="fdot ${i<on?"on":"off"}"></div>`;
+  $("main").innerHTML=`
+  <div class="funnel">
+    <div class="funnel-dots">${dots}</div>
+    <div class="funnel-num" id="fNum">${from}</div>
+    <div class="funnel-txt">${Math.max(0,from-to)} options filtered out</div>
+    <div class="funnel-note">Estimates from Houme India's tracked catalog</div>
+  </div>`;
+  const dur=1000,start=performance.now();
+  (function tick(now){
+    const p=Math.min((now-start)/dur,1);
+    $("fNum").innerHTML=Math.round(from-(from-to)*p)+`<span> options left</span>`;
+    if(p<1)requestAnimationFrame(tick);else setTimeout(cb,350);
+  })(performance.now());
+}
+function showLoading(){
+  $("prog").classList.remove("show");
+  $("main").innerHTML=`<div class="loading"><div class="spinner"></div><p>Finding your perfect match…</p></div>`;
+  setTimeout(()=>showResult(getProductKey()),700);
+}
+function priceBlock(p){
+  return`<div class="prices">
+    <div class="price-tag ${p.low==="amz"?"low":""}">${p.low==="amz"?`<span class="ptag-low">Lower</span>`:""}<span class="ptag-price">${p.amzP}</span><span class="ptag-platform">Amazon</span></div>
+    <div class="price-tag ${p.low==="fk"?"low":""}">${p.low==="fk"?`<span class="ptag-low">Lower</span>`:""}<span class="ptag-price">${p.fkP}</span><span class="ptag-platform">Flipkart</span></div>
+  </div>
+  <div class="price-upd">Prices updated: ${TOOL.pricesUpdated} · buy se pehle live price check karo</div>`;
+}
+function buyRow(p){
+  return`<div class="buy-row">
+    <a href="${p.amzLink}" class="buy-btn buy-amz" target="_blank" rel="noopener sponsored" data-p="${p.name}" data-pl="amazon" onclick="trackBuy(this)">Buy on Amazon</a>
+    <a href="${p.fkLink}" class="buy-btn buy-fk" target="_blank" rel="noopener sponsored" data-p="${p.name}" data-pl="flipkart" onclick="trackBuy(this)">Buy on Flipkart</a>
+  </div>`;
+}
+function pimg(p){return`<div class="pimg">${p.img?`<img src="${p.img}" alt="${p.name}">`:p.name.split(" ").slice(0,2).map(w=>w[0]).join("")}</div>`}
+function showResult(key){
+  saveProfile();
+  const prod=TOOL.products[key],sl=prod.segL;
+  track("tool_complete",{segment:sl,product:prod.pri.name});
+  const reasons=buildReasons();
+  const chipQ={flooring:{hard:"🪨 Hard Floor",carpet:"🟫 Carpet"},hair:{none:"✅ No Hair Issue",hair:"💇 Long Hair",pet:"🐾 Pet"},size:{small:"🏠 1–2 BHK",medium:"🏡 2–3 BHK",large:"🏘️ 3+ BHK/Villa"},inv:{manual:"🗑️ Manual",auto:"🤖 Auto-empty",omni:"✨ Full Omni"},city:{metro:"🏙️ Metro",tier2:"🌆 Tier-2/3"}};
+  const ch=Object.entries(chipQ).filter(([k])=>ans[k]).map(([k,v])=>`<span class="chip">${v[ans[k]]||""}</span>`).join("");
+  const accs=TOOL.accessories.filter(a=>a.segs.includes(prod.seg));
+  const lead=savedLead();
+  const disclosure=`<div class="disclosure">Disclosure: Houme India in links se affiliate commission kamata hai — aapki price same rehti hai. Recommendation hamesha research-based hoti hai, commission-based nahi.</div>`;
+  const shareText=encodeURIComponent(`Maine Houme India ke Robot Vacuum Finder se apna match nikala: ${prod.pri.name} (${sl} segment). Tum bhi try karo — ${TOOL.toolUrl}`);
+  const lad=TOOL.budgetLadder&&TOOL.budgetLadder[prod.seg];
+  $("main").innerHTML=`<div class="result">
+    <div class="topbar">
+      <button class="editbtn" onclick="restart()">✏️ Jawaab edit karo</button>
+      <a class="editbtn wa" href="https://wa.me/?text=${shareText}" target="_blank" rel="noopener" onclick="track('tool_share',{pos:'top'})">📲 Share karo</a>
+    </div>
+    <div class="result-hdr">
+      <h2>Your Perfect Pick — <span class="script">mil gaya!</span></h2>
+      <p>Based on your specific home — here's what matches and what doesn't</p>
+      <div class="chips">${ch}</div>
+    </div>
+    <div class="funnel-final">
+      <div class="funnel-final-num">${TOOL.startCount}→1</div>
+      <div class="funnel-final-txt"><b>${TOOL.startCount} options filtered down to your match</b><br>Amazon & Flipkart combined · estimates from our tracked catalog</div>
+    </div>
+    ${ans.inv==="omni"?`<div class="alert warn">⚡ <b>Order se pehle:</b> Omni station ko 16 Amp dedicated socket chahiye (washing machine jaisa point). 6 Amp extension board par circuit trip hoga — electrician se check karwa lo.</div>`:""}
+
+    <div class="pcard pri">
+      <div class="pbadge best">🥇 Your Match</div>
+      <div class="pbody">
+        <div class="ptop">${pimg(prod.pri)}<div><div class="pname">${prod.pri.name}</div><div class="pseg">${sl} Segment</div></div></div>
+        ${priceBlock(prod.pri)}
+        <div class="specs">${prod.pri.specs.map(s=>`<span class="spec">${s}</span>`).join("")}</div>
+        <div class="reasons"><div class="reasons-hd">Why this is right for you</div>${reasons.map(r=>`<div class="reason">${r}</div>`).join("")}</div>
+        ${disclosure}
+        ${buyRow(prod.pri)}
+      </div>
+    </div>
+
+    ${prod.sec?`
+    <div class="pcard" style="border:2px solid var(--br)">
+      <div class="pbadge alt">🥈 Also Consider</div>
+      <div class="pbody">
+        <div class="ptop">${pimg(prod.sec)}<div><div class="pname">${prod.sec.name}</div><div class="pseg">${sl} Segment</div></div></div>
+        ${priceBlock(prod.sec)}
+        <div class="specs">${prod.sec.specs.map(s=>`<span class="spec">${s}</span>`).join("")}</div>
+        ${prod.sec.upgrade?`<div class="upgrade">💡 <b>Upgrade path:</b> ${prod.sec.upgrade}</div>`:""}
+        ${prod.sec.consider?`<div class="consider"><b>Isko choose karo agar:</b> ${prod.sec.consider}</div>`:""}
+        ${buyRow(prod.sec)}
+      </div>
+    </div>`:""}
+
+    ${lad?`
+    <div class="sec-label">Budget flexible hai? Poori picture dekh lo</div>
+    ${lad.cheaper&&lad.cheaper.name!==prod.pri.name?`
+    <div class="lad">
+      <span class="lad-tag down">₹ Kam budget option — par yeh compromises honge</span>
+      <div class="lad-hd"><span class="lad-name">${lad.cheaper.name}</span><span class="lad-price">${lad.cheaper.price}</span></div>
+      <div class="lad-points">${lad.cheaper.points.map(p=>`<div class="lad-pt bad">${p}</div>`).join("")}</div>
+      <a class="lad-cta" href="${lad.cheaper.link}" target="_blank" rel="noopener sponsored" onclick="track('tool_ladder_click',{dir:'down'})">Compromise manzoor hai — yeh dekho →</a>
+    </div>`:""}
+    ${lad.upgrade&&lad.upgrade.name!==prod.pri.name?`
+    <div class="lad">
+      <span class="lad-tag up">₹ Upgrade option — yeh extra milega</span>
+      <div class="lad-hd"><span class="lad-name">${lad.upgrade.name}</span><span class="lad-price">${lad.upgrade.price}</span></div>
+      <div class="lad-points">${lad.upgrade.points.map(p=>`<div class="lad-pt good">${p}</div>`).join("")}</div>
+      <a class="lad-cta" href="${lad.upgrade.link}" target="_blank" rel="noopener sponsored" onclick="track('tool_ladder_click',{dir:'up'})">Upgrade dekho →</a>
+    </div>`:""}`:""}
+
+    <div class="sec-label">Iske saath yeh bhi lagega</div>
+    ${accs.map(a=>`
+      <div class="acc-card">
+        <div class="acc-ico">${a.ico}</div>
+        <div style="flex:1;min-width:0"><div class="acc-name">${a.name}</div><div class="acc-why">${a.why}</div></div>
+        <a class="acc-btn ${a.link.startsWith('#TOOL')&&!a.isToolLive?'':''}" href="${a.link}" target="_blank" rel="noopener sponsored" onclick="track('tool_accessory_click',{item:'${a.name.replace(/'/g,"")}'})">${a.isTool?"Tool →":"Dekho →"}</a>
+      </div>`).join("")}
+
+    <div class="pcard">
+      <div class="pbadge lead">📘 Free Guide</div>
+      <div class="pbody" id="leadCardBody">
+        <div class="pname" style="font-size:15px">Full Robot Vacuum Buying Guide — free PDF</div>
+        <p class="lead-sub">Installation checklist, maintenance schedule, price-drop alerts — sab links ke saath, family group mein forward karne layak. Email ya WhatsApp, jo aasan ho.</p>
+        <div class="lead-row">
+          <input id="leadInput" class="lead-input" placeholder="Email ya WhatsApp number" value="${lead?lead.value:""}" autocomplete="email">
+          <button class="lead-btn" onclick="submitLead()">Send</button>
+        </div>
+        <div class="lead-err" id="leadErr"></div>
+      </div>
+    </div>
+
+    <div class="notbuy">
+      <div class="notbuy-hd">❌ These Are NOT For You</div>
+      <div class="notbuy-sub">Humne yeh bhi check kiye — aapke ghar ke liye fit nahi</div>
+      ${prod.rejects.map(r=>`
+        <div class="rej-card"><div class="rej-x">✗</div>
+          <div><div class="rej-name">${r.name} <span class="rej-price">${r.price}</span></div>
+          <div class="rej-reason">${r.reason}</div></div>
+        </div>`).join("")}
+    </div>
+
+    <div class="tips-wrap">
+      <button class="tips-toggle" id="tipsTgl" onclick="toggleTips()">📋 Day 1 Checklist — jo installer nahi batayega <span>▼</span></button>
+      <div class="tips-body" id="tipsBody">${TOOL.tips.map(([i,t])=>`<div class="tip"><span class="tip-ico">${i}</span><span>${t}</span></div>`).join("")}</div>
+    </div>
+
+    <a class="offers-btn" href="${TOOL.offersLink}" target="_blank" rel="noopener sponsored" onclick="track('tool_offers_click')">🏷️ Aaj ke best offers on robot vacuums — dekho</a>
+
+    <div class="sec-label">Aur kya select karna hai?</div>
+    <div class="xgrid">${TOOL.crossTools.map(x=>`
+      <a class="xtool" href="${x.live?x.link:'#'}" ${x.live?'':'onclick="return false"'} data-x="${x.name}" onclick="track('tool_cross_click',{to:'${x.name}'})">
+        <span class="xtool-badge ${x.live?"xb-live":"xb-soon"}">${x.live?"Live":"Jald aa raha"}</span>
+        <div class="xtool-ico">${x.ico}</div>
+        <div class="xtool-name">${x.name}</div>
+        <div class="xtool-sub">${x.sub}</div>
+      </a>`).join("")}</div>
+
+    <a class="share-btn" href="https://wa.me/?text=${shareText}" target="_blank" rel="noopener" onclick="track('tool_share')">📲 WhatsApp par family group mein share karo</a>
+    <a class="consult" href="${TOOL.consultLink}" target="_blank" rel="noopener" onclick="track('tool_consult_click')">📞 Book a consultation with Ar. Sourabh Jain →</a>
+    <button class="restart" onclick="restart()">↩ Start Over</button>
+  </div>`;
+}
+function toggleTips(){$("tipsTgl").classList.toggle("open");$("tipsBody").classList.toggle("open")}
+function submitLead(){
+  const raw=$("leadInput").value.trim();
+  const digits=raw.replace(/[\s\-+]/g,"").replace(/^91/,"");
+  const err=$("leadErr");let channel=null,value=null;
+  if(/^[6-9]\d{9}$/.test(digits)){channel="whatsapp";value=digits}
+  else if(/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(raw)){channel="email";value=raw.toLowerCase()}
+  if(!channel){err.textContent="Valid email ya 10-digit WhatsApp number daalo";err.classList.add("show");return}
+  err.classList.remove("show");
+  try{localStorage.setItem("houme_lead",JSON.stringify({channel,value}))}catch(e){}
+  track("tool_lead",{channel});
+  const key=getProductKey();
+  const payload={tool:TOOL.slug,channel,value,product:TOOL.products[key].pri.name,segment:TOOL.products[key].segL,answers:ans,ts:new Date().toISOString()};
+  if(TOOL.leadWebhook){try{fetch(TOOL.leadWebhook,{method:"POST",mode:"no-cors",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)})}catch(e){}}
+  $("leadCardBody").innerHTML=`<div class="lead-ok">✅ Done! Guide ${channel==="whatsapp"?"WhatsApp par":"email par"} aa jayega. Aapka contact save ho gaya — doosre Houme tools mein dobara nahi maangenge.</div>`;
+}
+/* Start Over keeps saved answers — user lands on Q1 with selections pre-filled */
+function restart(){
+  track("tool_restart");
+  idx=0;seg=SEGF[ans.inv]||null;
+  $("prog").classList.add("show");
+  renderQ();
+}
+function freshStart(){track("tool_fresh_start");ans={};persistAns();idx=0;seg=null;showHero()}
+/* INIT */
+$("hdrSub").textContent=TOOL.label;
+document.title=TOOL.label+" — Houme India";
+ans=loadAns();seg=SEGF[ans.inv]||null;
+showHero();
+</script>
+</body>
+</html>

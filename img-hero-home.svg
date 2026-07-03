@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6E8D8"/><stop offset="1" stop-color="#E8CDB0"/></linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A7A6A"/><stop offset="1" stop-color="#5C5148"/></linearGradient>
+<radialGradient id="lamp" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#FFD9A0" stop-opacity="0.95"/><stop offset="1" stop-color="#FFD9A0" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="1200" fill="url(#wall)"/>
+<rect x="960" y="120" width="480" height="640" rx="14" fill="url(#sky)"/><path d="M1200 120 v640 M960 440 h480" stroke="#4A4038" stroke-width="16"/>
+<rect x="940" y="100" width="520" height="20" fill="#3A332C"/><rect x="940" y="760" width="520" height="20" fill="#3A332C"/>
+<ellipse cx="1140" cy="1105" rx="420" ry="46" fill="#000" opacity="0.25"/>
+<rect x="760" y="880" width="760" height="200" rx="34" fill="#C9BBA8"/><rect x="760" y="820" width="760" height="90" rx="34" fill="#D8CCBB"/>
+<rect x="742" y="860" width="90" height="230" rx="26" fill="#D8CCBB"/><rect x="1448" y="860" width="90" height="230" rx="26" fill="#D8CCBB"/>
+<rect x="900" y="836" width="150" height="90" rx="20" fill="#B8452E"/><rect x="1090" y="836" width="150" height="90" rx="20" fill="#EFE6D8"/>
+<circle cx="360" cy="330" r="230" fill="url(#lamp)"/>
+<rect x="330" y="260" width="60" height="380" rx="10" fill="#3A332C"/><path d="M270 260 h180 l-30 -90 h-120 z" fill="#4A4038"/><path d="M285 255 h150 l-24 -74 h-102 z" fill="#FFE1B0" opacity="0.9"/>
+<ellipse cx="360" cy="1080" rx="200" ry="34" fill="#000" opacity="0.22"/>
+<path d="M250 1060 q-40 -240 60 -300 q-90 -30 -60 -140 q80 20 90 100 q30 -120 130 -130 q10 110 -70 170 q100 -20 130 60 q-90 80 -180 60 q60 60 40 180 z" fill="#3E5C3A"/>
+<rect x="205" y="1040" width="310" height="120" rx="18" fill="#8A4A3A"/>
+<rect x="120" y="140" width="220" height="16" rx="8" fill="#E8342A"/>
+</svg>
